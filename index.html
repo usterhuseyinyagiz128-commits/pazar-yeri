@@ -647,7 +647,7 @@ function car(o){const h=[...(o.n+(o.plaka||''))].reduce((a,c)=>(a*31+c.charCodeA
  if(o.plaka){const c=el('canvas');c.width=256;c.height=56;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,256,56);x.fillStyle='#003399';x.fillRect(0,0,28,56);x.fillStyle='#fff';x.font='bold 16px sans-serif';x.fillText('TR',3,48);x.fillStyle='#111';x.font='bold 34px sans-serif';x.textAlign='center';x.fillText(o.plaka,142,40);const map=new T.CanvasTexture(c);
   for(const d of[1,-1]){const p=mesh(new T.PlaneGeometry(.66,.15),new T.MeshBasicMaterial({map}),d*2.29,.45+yk,0);p.rotation.y=d*Math.PI/2}}
  g.scale.set(1.28,1.12,1.18);return g}
-const surum=el('div','Sürüm 22');surum.style.cssText='position:fixed;left:6px;bottom:2px;z-index:30;font:11px sans-serif;color:#fff;background:#0008;padding:1px 6px;border-radius:6px;pointer-events:none';document.body.append(surum);$('w').append(surum.cloneNode(true));
+const surum=el('div','Sürüm 23');surum.style.cssText='position:fixed;left:6px;bottom:2px;z-index:30;font:11px sans-serif;color:#fff;background:#0008;padding:1px 6px;border-radius:6px;pointer-events:none';document.body.append(surum);$('w').append(surum.cloneNode(true));
 const mEski=model;model=o=>o.c=='Araba'?car(o):mEski(o);
 for(const k in shots)delete shots[k];
 render();if(window.THREE&&!$('w').hidden)build();
@@ -707,7 +707,7 @@ car=function(o){const h=[...(o.n+(o.plaka||''))].reduce((a,c)=>(a*31+c.charCodeA
  for(const s of[-1,1]){const z=s*(P.en-.04);kutu(.22,.13,.24,ad=='coupe'?siyah:paint,.82,bel(.82)+.09,s*(P.en+.1));kutu(.2,.03,.03,krom,-.1,bel(0)-.13,z);kutu(1.75,.13,.1,siyah,0,P.alt+.06,z);
   if(ad=='jdm'){kutu(.5,.06,.3,paint,1.55,bel(1.55)+.01,s*.5);kutu(.3,.02,.26,far,2.18,P.alt+.22,s*.56)}}
  // ön yüz
- const oy=(P.bel[5][1]+P.alt)/2;
+ const oy=(P.bel[P.bel.length-1][1]+P.alt)/2;
  for(const s of[-1,1]){
   if(ad=='muscle')kutu(.06,.08,.42,far,2.21,oy+.14,s*.44);
   else if((ad=='suv'||ad=='g63')){kutu(.06,.1,.36,far,2.21,oy+.19,s*.52);kutu(.07,.025,.4,krom,2.215,oy+.27,s*.52)}
